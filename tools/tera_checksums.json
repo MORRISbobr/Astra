@@ -1,0 +1,15 @@
+{
+  "models/duration_predictor.onnx": "15248b4751493fe48543f01164cd9b74d103b4483c63367a01c344442ebf03d8",
+  "models/sampler_distilled_cfg3_8step.onnx": "921a050f19794bf97234ca8ffc0298559eaca466d9f7f3b72ec41dfefb37acc6",
+  "models/text_encoder.onnx": "d59b7911fe9e465988f26bedbf7c34ef9b2c5588d9b0da5f86d41340a3324a12",
+  "models/vocoder.onnx": "d4e4cf9a9b9de8cca28f309c4cb7735327322b5a764ba61dfc3706c3c7942c07",
+  "styles/ru_f1/style_dp.npy": "189e1eabfccf8f0f76a6b10d84ba0fdde18de2ecc2c2e16e3a790f961db95382",
+  "styles/ru_f1/style_ttl.npy": "489cb6d10f3e2528d7ac4b3e4d8b01ca54d44b98d193dd26684b16c3a24bd9a7",
+  "styles/ru_f2/style_dp.npy": "48c10c8c3e6f9016e4ff625425450b99772a9246ffed6b062d236f23863b27d1",
+  "styles/ru_f2/style_ttl.npy": "4947fa632443f8ad8343399ac258f67f1e85e9594cf5d42ef7e18d6f6fa3e763",
+  "styles/ru_m1/style_dp.npy": "0bbdbe5044f5682152b1fe399f7681424870e03023e857b9706863a6d73bf9e9",
+  "styles/ru_m1/style_ttl.npy": "0a49356abab63262e3183518eacadd9e073681f87b8bfd86f7b5aed0317fbd0c",
+  "styles/ru_m5/style_dp.npy": "79741747bb75e0dac2357c089bc923926c4a34fe46b5ce9f85376b14b8e59bf9",
+  "styles/ru_m5/style_ttl.npy": "6eccc64350dcc23a8e790eebd7abbec24b0055e6451d975deffa899885e26e99",
+  "unicode_indexer.json": "c1ed0c0804b836bd0e38170ae7b5b00647d818c5f659fcf21fa0feea950aa04d"
+}

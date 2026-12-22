@@ -1,0 +1,45 @@
+{
+  "games": 200,
+  "first_seed": 1500000,
+  "last_seed": 1500199,
+  "model": "qwen2.5-0.5b-instruct",
+  "level": "planner",
+  "grammar": true,
+  "system": "Choose the best letter. Maximize the value of the clue. Minimize risk of discard. Prefer a sure point and help your partner in Hanabi.",
+  "labels": {
+    "A": 3903,
+    "C": 1265,
+    "B": 1817
+  },
+  "median_ms": 93,
+  "api_cost_usd": 0,
+  "mean": 19.375,
+  "ci95": [
+    19.0759,
+    19.6741
+  ],
+  "turns": 14051,
+  "plays": 3992,
+  "misplays": 117,
+  "partner_turns": 6985,
+  "partner_plays": 1891,
+  "partner_misses": 54,
+  "choices": 6985,
+  "input_tokens": 867690,
+  "output_tokens": 6985,
+  "reference_plays": 4256,
+  "reference_misplays": 130,
+  "error_per_turn": 0.00832680947975233,
+  "error_per_play": 0.02930861723446894,
+  "reference_mean": 20.63,
+  "paired": {
+    "mean_change": -1.255,
+    "ci95": [
+      -1.5814,
+      -0.9286
+    ],
+    "higher": 46,
+    "same": 30,
+    "lower": 124
+  }
+}

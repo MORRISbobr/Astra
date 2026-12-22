@@ -1,0 +1,68 @@
+{
+  "start": 1202000,
+  "count": 500,
+  "levels": {
+    "easy": "planner",
+    "medium": "manual",
+    "hard": "rules"
+  },
+  "targets": {
+    "easy": 12,
+    "medium": 16,
+    "hard": 20
+  },
+  "target_rates": {
+    "planner": {
+      "easy": 1.0,
+      "medium": 0.92,
+      "hard": 0.142
+    },
+    "rules": {
+      "easy": 0.986,
+      "medium": 0.666,
+      "hard": 0.054
+    }
+  },
+  "means": {
+    "planner": {
+      "easy": 20.636,
+      "medium": 19.024,
+      "hard": 17.344
+    },
+    "rules": {
+      "easy": 17.332,
+      "medium": 16.18,
+      "hard": 17.002
+    }
+  },
+  "paired_ci95": {
+    "planner": {
+      "easy_minus_medium": [
+        1.3808,
+        1.8432
+      ],
+      "medium_minus_hard": [
+        1.4414,
+        1.9186
+      ],
+      "easy_minus_hard": [
+        3.0878,
+        3.4962
+      ]
+    },
+    "rules": {
+      "easy_minus_medium": [
+        0.9487,
+        1.3553
+      ],
+      "medium_minus_hard": [
+        -1.0009,
+        -0.6431
+      ],
+      "easy_minus_hard": [
+        0.1437,
+        0.5163
+      ]
+    }
+  }
+}

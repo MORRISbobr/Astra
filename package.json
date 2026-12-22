@@ -1,0 +1,33 @@
+{
+  "name": "astra-a1",
+  "productName": "Astra",
+  "version": "1.3.0",
+  "private": true,
+  "description": "Кооперативная игра с ИИ-напарником и голосовым тренером",
+  "main": "electron/main.cjs",
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "start": "npm run model && npm run build && electron .",
+    "model": "node tools/weights.mjs",
+    "open": "electron .",
+    "build": "npm run build -w frontend && node tools/assemble-web.mjs",
+    "web": "node tools/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "compare": "node tools/compare_web.mjs",
+    "package": "npm run model && npm run build && node tools/package.mjs",
+    "check": "npm run check -w frontend && npm test"
+  },
+  "engines": {
+    "node": ">=24.13"
+  },
+  "devDependencies": {
+    "@electron/packager": "20.3.1",
+    "electron": "45.8.1",
+    "pyodide": "314.0.8"
+  },
+  "dependencies": {
+    "@wllama/wllama": "4.1.0"
+  }
+}

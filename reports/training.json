@@ -1,0 +1,471 @@
+{
+  "sampler_seed": 80517,
+  "objective": "mean(score - 0.75 * misplays)",
+  "train": [
+    {
+      "generation": 1,
+      "start": 10000,
+      "count_per_candidate": 140,
+      "candidates": 20,
+      "center": {
+        "play_at": 0.79496,
+        "hinted_bonus": 0.21084,
+        "give_hint": 3.61481,
+        "protect": 3.576,
+        "critical": 3.25331,
+        "keep_play": 1.953,
+        "keep_known": 1.92571,
+        "age": 0.33636,
+        "keep_chip": 2.25905,
+        "information": 0.28103,
+        "prefer_play": 3.5731
+      },
+      "best": {
+        "play_at": 0.72658,
+        "hinted_bonus": 0.12131,
+        "give_hint": 3.8486,
+        "protect": 1.53277,
+        "critical": 0.5,
+        "keep_play": 2.07214,
+        "keep_known": 1.60879,
+        "age": 0.02547,
+        "keep_chip": 1.09236,
+        "information": 0.22677,
+        "prefer_play": 3.50824
+      },
+      "objective": 20.0875,
+      "mean_score": 20.542857142857144,
+      "misplays": 85
+    },
+    {
+      "generation": 2,
+      "start": 10140,
+      "count_per_candidate": 140,
+      "candidates": 20,
+      "center": {
+        "play_at": 0.76673,
+        "hinted_bonus": 0.14608,
+        "give_hint": 3.37493,
+        "protect": 3.22127,
+        "critical": 2.71844,
+        "keep_play": 1.94162,
+        "keep_known": 2.19304,
+        "age": 0.17246,
+        "keep_chip": 2.36468,
+        "information": 0.28464,
+        "prefer_play": 3.71796
+      },
+      "best": {
+        "play_at": 0.86646,
+        "hinted_bonus": 0.17884,
+        "give_hint": 3.3451,
+        "protect": 3.88655,
+        "critical": 2.22151,
+        "keep_play": 2.42246,
+        "keep_known": 3.0,
+        "age": 0.06073,
+        "keep_chip": 3.72404,
+        "information": 0.39741,
+        "prefer_play": 4.26101
+      },
+      "objective": 20.164285714285715,
+      "mean_score": 20.357142857142858,
+      "misplays": 36
+    },
+    {
+      "generation": 3,
+      "start": 10280,
+      "count_per_candidate": 140,
+      "candidates": 20,
+      "center": {
+        "play_at": 0.78878,
+        "hinted_bonus": 0.13489,
+        "give_hint": 3.19542,
+        "protect": 3.10568,
+        "critical": 2.51601,
+        "keep_play": 1.74527,
+        "keep_known": 2.5291,
+        "age": 0.08064,
+        "keep_chip": 2.3327,
+        "information": 0.26388,
+        "prefer_play": 3.81521
+      },
+      "best": {
+        "play_at": 0.82846,
+        "hinted_bonus": 0.00366,
+        "give_hint": 2.35673,
+        "protect": 2.52286,
+        "critical": 2.85828,
+        "keep_play": 1.41108,
+        "keep_known": 2.25812,
+        "age": 0.0,
+        "keep_chip": 2.17162,
+        "information": 0.19983,
+        "prefer_play": 4.03164
+      },
+      "objective": 20.298214285714284,
+      "mean_score": 20.4,
+      "misplays": 19
+    },
+    {
+      "generation": 4,
+      "start": 10420,
+      "count_per_candidate": 140,
+      "candidates": 20,
+      "center": {
+        "play_at": 0.80433,
+        "hinted_bonus": 0.13979,
+        "give_hint": 3.30171,
+        "protect": 2.62689,
+        "critical": 1.85945,
+        "keep_play": 1.51764,
+        "keep_known": 2.4615,
+        "age": 0.05719,
+        "keep_chip": 2.54964,
+        "information": 0.27266,
+        "prefer_play": 3.89713
+      },
+      "best": {
+        "play_at": 0.79189,
+        "hinted_bonus": 0.10108,
+        "give_hint": 3.25021,
+        "protect": 1.93,
+        "critical": 1.74529,
+        "keep_play": 1.40042,
+        "keep_known": 2.46945,
+        "age": 0.10397,
+        "keep_chip": 2.97295,
+        "information": 0.36241,
+        "prefer_play": 4.1509
+      },
+      "objective": 20.7375,
+      "mean_score": 20.978571428571428,
+      "misplays": 45
+    },
+    {
+      "generation": 5,
+      "start": 10560,
+      "count_per_candidate": 140,
+      "candidates": 20,
+      "center": {
+        "play_at": 0.79176,
+        "hinted_bonus": 0.14497,
+        "give_hint": 3.35132,
+        "protect": 2.36557,
+        "critical": 1.40953,
+        "keep_play": 1.45476,
+        "keep_known": 2.4475,
+        "age": 0.05547,
+        "keep_chip": 2.51371,
+        "information": 0.28313,
+        "prefer_play": 3.92506
+      },
+      "best": {
+        "play_at": 0.78095,
+        "hinted_bonus": 0.16543,
+        "give_hint": 3.1334,
+        "protect": 1.67505,
+        "critical": 1.52826,
+        "keep_play": 1.48902,
+        "keep_known": 2.48017,
+        "age": 0.00424,
+        "keep_chip": 2.53465,
+        "information": 0.18643,
+        "prefer_play": 3.84677
+      },
+      "objective": 20.480357142857144,
+      "mean_score": 20.892857142857142,
+      "misplays": 77
+    },
+    {
+      "generation": 6,
+      "start": 10700,
+      "count_per_candidate": 140,
+      "candidates": 20,
+      "center": {
+        "play_at": 0.79365,
+        "hinted_bonus": 0.15737,
+        "give_hint": 3.26215,
+        "protect": 2.61356,
+        "critical": 1.25386,
+        "keep_play": 1.5981,
+        "keep_known": 2.40113,
+        "age": 0.04529,
+        "keep_chip": 2.44807,
+        "information": 0.30737,
+        "prefer_play": 3.87227
+      },
+      "best": {
+        "play_at": 0.7671,
+        "hinted_bonus": 0.11562,
+        "give_hint": 2.80094,
+        "protect": 2.35135,
+        "critical": 1.40735,
+        "keep_play": 1.5514,
+        "keep_known": 2.37865,
+        "age": 0.05856,
+        "keep_chip": 2.2443,
+        "information": 0.39784,
+        "prefer_play": 3.92883
+      },
+      "objective": 20.373214285714287,
+      "mean_score": 20.764285714285716,
+      "misplays": 73
+    },
+    {
+      "generation": 7,
+      "start": 10840,
+      "count_per_candidate": 140,
+      "candidates": 20,
+      "center": {
+        "play_at": 0.78516,
+        "hinted_bonus": 0.14714,
+        "give_hint": 3.12254,
+        "protect": 2.54008,
+        "critical": 1.49633,
+        "keep_play": 1.46108,
+        "keep_known": 2.29898,
+        "age": 0.03347,
+        "keep_chip": 2.59588,
+        "information": 0.34047,
+        "prefer_play": 3.82641
+      },
+      "best": {
+        "play_at": 0.78779,
+        "hinted_bonus": 0.11107,
+        "give_hint": 2.84699,
+        "protect": 3.0559,
+        "critical": 2.35894,
+        "keep_play": 1.28134,
+        "keep_known": 2.10387,
+        "age": 0.03143,
+        "keep_chip": 2.66513,
+        "information": 0.36508,
+        "prefer_play": 3.78148
+      },
+      "objective": 20.460714285714285,
+      "mean_score": 20.75,
+      "misplays": 54
+    },
+    {
+      "generation": 8,
+      "start": 10980,
+      "count_per_candidate": 140,
+      "candidates": 20,
+      "center": {
+        "play_at": 0.79111,
+        "hinted_bonus": 0.14059,
+        "give_hint": 3.04416,
+        "protect": 2.86974,
+        "critical": 1.68977,
+        "keep_play": 1.50602,
+        "keep_known": 2.2046,
+        "age": 0.04148,
+        "keep_chip": 2.59084,
+        "information": 0.32053,
+        "prefer_play": 3.85528
+      },
+      "best": {
+        "play_at": 0.81507,
+        "hinted_bonus": 0.16685,
+        "give_hint": 2.92967,
+        "protect": 3.09332,
+        "critical": 1.54434,
+        "keep_play": 1.42335,
+        "keep_known": 2.15915,
+        "age": 0.05794,
+        "keep_chip": 2.61249,
+        "information": 0.24994,
+        "prefer_play": 3.89079
+      },
+      "objective": 20.5,
+      "mean_score": 20.885714285714286,
+      "misplays": 72
+    }
+  ],
+  "validation_start": 40000,
+  "validation_count": 400,
+  "finalists": [
+    {
+      "weights": {
+        "play_at": 0.81,
+        "hinted_bonus": 0.0,
+        "give_hint": 1.6,
+        "protect": 2.3,
+        "critical": 5.0,
+        "keep_play": 2.1,
+        "keep_known": 0.0,
+        "age": 0.025,
+        "keep_chip": 0.0,
+        "information": 0.2,
+        "prefer_play": 1.3
+      },
+      "objective": 16.885625,
+      "mean_score": 17.1875,
+      "misplays": 161
+    },
+    {
+      "weights": {
+        "play_at": 0.72658,
+        "hinted_bonus": 0.12131,
+        "give_hint": 3.8486,
+        "protect": 1.53277,
+        "critical": 0.5,
+        "keep_play": 2.07214,
+        "keep_known": 1.60879,
+        "age": 0.02547,
+        "keep_chip": 1.09236,
+        "information": 0.22677,
+        "prefer_play": 3.50824
+      },
+      "objective": 20.115625,
+      "mean_score": 20.59,
+      "misplays": 253
+    },
+    {
+      "weights": {
+        "play_at": 0.86646,
+        "hinted_bonus": 0.17884,
+        "give_hint": 3.3451,
+        "protect": 3.88655,
+        "critical": 2.22151,
+        "keep_play": 2.42246,
+        "keep_known": 3.0,
+        "age": 0.06073,
+        "keep_chip": 3.72404,
+        "information": 0.39741,
+        "prefer_play": 4.26101
+      },
+      "objective": 19.9675,
+      "mean_score": 20.23,
+      "misplays": 140
+    },
+    {
+      "weights": {
+        "play_at": 0.82846,
+        "hinted_bonus": 0.00366,
+        "give_hint": 2.35673,
+        "protect": 2.52286,
+        "critical": 2.85828,
+        "keep_play": 1.41108,
+        "keep_known": 2.25812,
+        "age": 0.0,
+        "keep_chip": 2.17162,
+        "information": 0.19983,
+        "prefer_play": 4.03164
+      },
+      "objective": 20.18375,
+      "mean_score": 20.36,
+      "misplays": 94
+    },
+    {
+      "weights": {
+        "play_at": 0.79189,
+        "hinted_bonus": 0.10108,
+        "give_hint": 3.25021,
+        "protect": 1.93,
+        "critical": 1.74529,
+        "keep_play": 1.40042,
+        "keep_known": 2.46945,
+        "age": 0.10397,
+        "keep_chip": 2.97295,
+        "information": 0.36241,
+        "prefer_play": 4.1509
+      },
+      "objective": 20.171875,
+      "mean_score": 20.4475,
+      "misplays": 147
+    },
+    {
+      "weights": {
+        "play_at": 0.78095,
+        "hinted_bonus": 0.16543,
+        "give_hint": 3.1334,
+        "protect": 1.67505,
+        "critical": 1.52826,
+        "keep_play": 1.48902,
+        "keep_known": 2.48017,
+        "age": 0.00424,
+        "keep_chip": 2.53465,
+        "information": 0.18643,
+        "prefer_play": 3.84677
+      },
+      "objective": 20.266875,
+      "mean_score": 20.6775,
+      "misplays": 219
+    },
+    {
+      "weights": {
+        "play_at": 0.7671,
+        "hinted_bonus": 0.11562,
+        "give_hint": 2.80094,
+        "protect": 2.35135,
+        "critical": 1.40735,
+        "keep_play": 1.5514,
+        "keep_known": 2.37865,
+        "age": 0.05856,
+        "keep_chip": 2.2443,
+        "information": 0.39784,
+        "prefer_play": 3.92883
+      },
+      "objective": 20.17375,
+      "mean_score": 20.6275,
+      "misplays": 242
+    },
+    {
+      "weights": {
+        "play_at": 0.78779,
+        "hinted_bonus": 0.11107,
+        "give_hint": 2.84699,
+        "protect": 3.0559,
+        "critical": 2.35894,
+        "keep_play": 1.28134,
+        "keep_known": 2.10387,
+        "age": 0.03143,
+        "keep_chip": 2.66513,
+        "information": 0.36508,
+        "prefer_play": 3.78148
+      },
+      "objective": 20.005625,
+      "mean_score": 20.3525,
+      "misplays": 185
+    },
+    {
+      "weights": {
+        "play_at": 0.81507,
+        "hinted_bonus": 0.16685,
+        "give_hint": 2.92967,
+        "protect": 3.09332,
+        "critical": 1.54434,
+        "keep_play": 1.42335,
+        "keep_known": 2.15915,
+        "age": 0.05794,
+        "keep_chip": 2.61249,
+        "information": 0.24994,
+        "prefer_play": 3.89079
+      },
+      "objective": 20.436875,
+      "mean_score": 20.87,
+      "misplays": 231
+    },
+    {
+      "weights": {
+        "play_at": 0.79111,
+        "hinted_bonus": 0.14059,
+        "give_hint": 3.04416,
+        "protect": 2.86974,
+        "critical": 1.68977,
+        "keep_play": 1.50602,
+        "keep_known": 2.2046,
+        "age": 0.04148,
+        "keep_chip": 2.59084,
+        "information": 0.32053,
+        "prefer_play": 3.85528
+      },
+      "objective": 20.284375,
+      "mean_score": 20.71,
+      "misplays": 227
+    }
+  ],
+  "winner_index": 8
+}

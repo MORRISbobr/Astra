@@ -1,0 +1,220 @@
+.replay {
+  --cw: 72px;
+  max-width: 100%;
+}
+.transport,
+.before,
+.viewTitle,
+.seen,
+.seen > div,
+.seen b {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.transport {
+  margin-bottom: 13px;
+  font: 500 12px var(--mono);
+  color: var(--amber);
+}
+.transport .iconBtn {
+  border-color: var(--line);
+}
+.transport .iconBtn:disabled {
+  opacity: 0.33;
+}
+.transport input {
+  accent-color: var(--copper);
+  cursor: pointer;
+  min-width: 40px;
+  flex: 1;
+}
+.before {
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--soft);
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.before b {
+  font-weight: 500;
+  color: var(--ink);
+}
+.replay .stacks {
+  padding: 11px 0;
+  margin: 13px 0 8px;
+  border-block: 1px solid var(--line-soft);
+}
+.replay .stackMark {
+  font-size: 17px;
+}
+.replay .stackMark .suit {
+  width: 20px;
+}
+.viewTitle {
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.viewTitle h3 {
+  margin: 0;
+}
+.viewTitle .textBtn {
+  color: var(--amber);
+}
+.replay .cards {
+  gap: 10px;
+  justify-items: center;
+}
+.replay .mini {
+  max-width: var(--cw);
+  width: 100%;
+  text-align: center;
+}
+.mini .underCard {
+  display: none;
+}
+.mini strong {
+  display: block;
+  margin: 7px auto;
+  color: var(--ink);
+  font: 500 12px var(--mono);
+}
+.mini .certain {
+  color: var(--green);
+}
+.replay .small {
+  text-align: center;
+  font-size: 11px;
+}
+.seen {
+  color: var(--soft);
+  font-size: 12px;
+  margin: 12px auto;
+  justify-content: space-between;
+}
+.seen > div {
+  gap: 6px;
+}
+.seen b {
+  gap: 2px;
+  padding: 3px 5px;
+  font: 500 13px var(--mono);
+  border: 1px solid transparent;
+}
+.seen b.indicated {
+  border-color: var(--amber);
+}
+.seen .suit {
+  width: 19px;
+}
+.verdict {
+  background: #9e5e2412;
+  border-left: 2px solid var(--copper);
+  padding: 11px 15px;
+}
+.verdict strong {
+  font: 500 13px var(--mono);
+  color: var(--amber);
+}
+.verdict p {
+  font-size: 12px;
+  line-height: 1.55;
+  margin: 5px 0;
+}
+.verdict span {
+  font: 400 11px/1.5 var(--mono);
+  color: var(--soft);
+}
+.mistake {
+  margin-top: 7px;
+  color: var(--amber);
+}
+.homeNav .demoLink {
+  display: inline-flex;
+}
+.verdict .cases {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 6px 0;
+}
+.verdict .cases span {
+  font: 500 11px var(--mono);
+  color: var(--tone);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding-right: 4px;
+}
+.cases .suit {
+  width: 17px;
+}
+@media (min-width: 601px) and (max-height: 805px) {
+  .dialogBody:has(.replay) {
+    max-height: 94svh;
+  }
+  .dialogBody:has(.replay) .dialogHeader {
+    padding: 15px 25px;
+  }
+  .dialogBody:has(.replay) .dialogContent {
+    padding: 15px 25px;
+  }
+  .replay {
+    --cw: 65px;
+  }
+  .replay .stacks {
+    padding: 7px 0;
+    margin: 8px 0 6px;
+  }
+  .replay .transport {
+    margin-bottom: 9px;
+  }
+  .replay .seen {
+    margin: 8px 0;
+  }
+  .replay .viewTitle {
+    margin-bottom: 9px;
+  }
+  .replay .verdict {
+    padding: 9px 13px;
+  }
+}
+@media (max-width: 600px) {
+  .replay {
+    --cw: min(62px, calc((100vw - 106px) / 5));
+  }
+  .replay .cards {
+    gap: 7px;
+  }
+  .viewTitle {
+    gap: 6px;
+  }
+  .viewTitle .textBtn {
+    font-size: 11px;
+  }
+  .viewTitle h3 {
+    font-size: 19px;
+  }
+  .seen {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .seen > div {
+    gap: 4px;
+  }
+  .seen b {
+    padding: 2px 3px;
+  }
+  .transport {
+    gap: 6px;
+    font-size: 10px;
+  }
+  .before {
+    font-size: 11px;
+  }
+  .replay .small {
+    font-size: 10px;
+    line-height: 1.45;
+  }
+}

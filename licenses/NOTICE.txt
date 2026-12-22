@@ -1,0 +1,66 @@
+ASTRA / A1. Local research interface and AI partner for OpenSpiel.
+
+The Windows, Linux and WebAssembly builds in vendor/ link the following components.
+
+OpenSpiel 2.0.2, Copyright DeepMind Technologies Limited and the OpenSpiel authors.
+https://github.com/google-deepmind/open_spiel/tree/v2.0.2
+Apache License 2.0, see Apache-2.0.txt.
+
+Hanabi Learning Environment, Copyright 2018 Google LLC.
+https://github.com/google-deepmind/hanabi-learning-environment/tree/54e79594f4b6fb40ebb3004289c6db0e34a8b5fb
+Apache License 2.0, see HLE-LICENSE.txt.
+
+Abseil C++ 20250814.1, Copyright The Abseil Authors.
+https://github.com/abseil/abseil-cpp/tree/20250814.1
+Apache License 2.0, see Apache-2.0.txt.
+
+nlohmann/json 3.11.3, Copyright Niels Lohmann. See json-MIT.txt.
+https://github.com/nlohmann/json/tree/v3.11.3
+
+The build selects a subset of upstream targets, adds a separate C API bridge,
+and ensures standard headers are available across compilers. No upstream
+source files were modified. See native/bridge.cc and native/CMakeLists.txt.
+
+The logo, suit drawings and starfield are original. No physical game art,
+brand artwork from the design reference, or code from AliasAI is included.
+The linked framework and contributors do not endorse this project.
+Font, icon and web-library notices are in frontend.txt.
+Python and bundled runtime dependency notices are in runtime.txt.
+
+The web and desktop versions include Pyodide 314.0.8 (MPL 2.0) unmodified.
+Source code and build instructions: https://github.com/pyodide/pyodide/tree/314.0.8
+See Pyodide-MPL2.txt, Python-3.14.txt and emscripten.txt.
+Compiled with Emscripten 4.0.23. See https://github.com/emscripten-core/emscripten/tree/4.0.23
+Desktop shell: Electron 45.8.1. See LICENSE and LICENSES.chromium.html in the binary distribution.
+
+Mira and Lev are in-game labels for recordings generated with TeraTTSv2 by TeraSpace,
+Russian voice styles ru_f2 and ru_m1. The model weights are not redistributed.
+https://huggingface.co/TeraSpace/TeraTTSv2
+See TeraTTSv2-LICENSE.txt and TeraTTSv2-LICENSE-OPENRAIL.txt.
+All four names refer to synthetic voices in the game.
+
+Russian coach voice clips for Ksenia and Aidar were synthesized offline
+with Silero TTS v5_6_ru by the Silero team, voices kseniya and aidar.
+https://github.com/snakers4/silero-models
+https://github.com/snakers4/silero-models/blob/master/LICENSE
+ONNX export by AIPark: https://huggingface.co/aiparkmsg/silero-tts-v5_6-ru
+Revision e292af96a257b3015689647dd31f1b80c092c62f.
+Source model and export: Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+International (CC BY-NC-SA 4.0). See Silero-CC-BY-NC-SA-4.0.txt.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+The Ksenia and Aidar recordings in this educational build are provided under those same terms.
+Original scripts, custom stress marks, pause trimming, high-pass filter,
+loudness matching and encoding to 48 kHz mono MP3 are by the Astra project.
+No voice model, synthesis runtime or voice API credentials ship with the game.
+
+Piper TTS 1.9.2 and ru_RU-denis-medium are an optional comparison script only.
+The voice dataset is marked CC0 in the model card, see piper-denis.txt.
+https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU/denis/medium
+The Piper runtime, ONNX model and MP3 encoder are build tools only. They are not shipped.
+
+The local partner and coach use unmodified Qwen2.5-0.5B-Instruct Q4_K_M weights.
+https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF
+Revision 9217f5db79a29953eb74d5343926648285ec7e67. Apache License 2.0.
+See Qwen-Apache-2.0.txt. Model file renamed to qwen.gguf.
+@wllama/wllama 4.1.0, https://github.com/ngxson/wllama, see wllama-MIT.txt.
+llama.cpp and ggml, https://github.com/ggml-org/llama.cpp, see llama.cpp-MIT.txt.

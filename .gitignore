@@ -1,0 +1,23 @@
+# Local environments and generated packaging directories
+.venv/
+node_modules/
+.build/
+models/*.gguf
+models/*.part
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.sqlite*
+*.db
+*.wav
+*.log
+.env
+.env.*
+reports/rerun/
+reports/local-*/
+.DS_Store
+.vscode/
+.idea/
+# Keep vendor/, frontend/dist/, voice clips and the frozen reports in the project.

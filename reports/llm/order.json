@@ -1,0 +1,8 @@
+{
+  "model": "qwen2.5-0.5b-instruct",
+  "positions": 36,
+  "requests": 216,
+  "first": 77,
+  "unchanged_action": 6,
+  "changed_action": 30
+}

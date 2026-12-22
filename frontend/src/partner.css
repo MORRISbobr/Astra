@@ -1,0 +1,157 @@
+.partnerConfig {
+  margin-bottom: 15px;
+}
+.partnerConfig .coachChoice {
+  padding-bottom: 0;
+}
+.partnerConfig .textBtn {
+  color: var(--amber);
+}
+.partnerConfig p,
+.rulebook .partnerConfig p {
+  margin: 6px 0 0;
+  color: var(--soft);
+  font-size: 12px;
+}
+.partnerConfig .partnerWarning,
+.rulebook .partnerConfig .partnerWarning {
+  color: #ffbf8f;
+}
+.sideLabel .partnerBadge {
+  display: inline-flex;
+  vertical-align: middle;
+  align-items: center;
+  gap: 5px;
+  margin: 0 0 3px 8px;
+  padding: 4px 8px;
+  color: var(--soft);
+  border: 1px solid var(--line-soft);
+  border-radius: 5px;
+  font: 500 11px/1.3 var(--mono);
+  background: #07070970;
+}
+.sideLabel .partnerBadge.on {
+  color: var(--amber);
+  background: #bc73131a;
+  border-color: var(--line);
+}
+.sideLabel .partnerBadge.warn {
+  color: #ffb79b;
+  border-color: #bd613f;
+}
+.sideLabel .partnerBadge:hover {
+  border-color: var(--amber);
+}
+.llmSpinner {
+  animation: llmTurn 1.5s linear infinite;
+}
+@keyframes llmTurn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .llmSpinner {
+    animation: none;
+  }
+}
+@media (max-width: 600px) {
+  .sideLabel .partnerBadge {
+    font-size: 10px;
+    margin-left: 4px;
+    padding: 4px;
+  }
+  .partnerBadge svg {
+    display: none;
+  }
+  .sideLabel h2:has(.partnerBadge) {
+    white-space: nowrap;
+  }
+}
+.outcome .modelTotals {
+  font-size: 12px;
+  color: var(--soft);
+  margin: 12px auto;
+}
+.modelEvidence {
+  padding: 12px 0;
+  font-size: 13px;
+  color: var(--soft);
+  border-top: 1px solid var(--line);
+}
+.nextChoice {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  color: var(--soft);
+  font-size: 12px;
+}
+.nextChoice .textBtn {
+  color: var(--amber);
+}
+.modelEvidence summary {
+  cursor: pointer;
+  color: var(--amber);
+}
+.modelEvidence ol {
+  list-style: none;
+  padding-inline-start: 0;
+}
+.modelEvidence li {
+  padding: 4px 0;
+}
+.modelEvidence .chosen {
+  color: var(--ink);
+  font-weight: 600;
+}
+.modelEvidence h4 {
+  margin: 14px 0 5px;
+  color: var(--ink);
+}
+.modelEvidence pre {
+  padding: 10px;
+  margin: 0;
+  background: #0005;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: 12px/1.5 var(--mono);
+}
+.modelEvidence p {
+  font-size: 12px;
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+
+.partnerConfig .modelName {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--amber);
+  font-size: 14px;
+}
+.modelName small {
+  color: var(--soft);
+  font-size: 12px;
+}
+.modelName span {
+  overflow-wrap: anywhere;
+}
+.llmNotice {
+  padding-top: 16px;
+}
+.llmNotice p {
+  color: var(--soft);
+  line-height: 1.55;
+}
+.journal .llmNotice {
+  padding: 18px 20px;
+}
+.llmNotice .btn {
+  margin-top: 14px;
+}
+.partnerConfig .coachChoice small {
+  display: block;
+}

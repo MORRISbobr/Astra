@@ -1,0 +1,22 @@
+[
+  {
+    "id": "tera-ru_f2",
+    "name": "Мира",
+    "source": "TeraTTSv2"
+  },
+  {
+    "id": "tera-ru_m1",
+    "name": "Лев",
+    "source": "TeraTTSv2"
+  },
+  {
+    "id": "kseniya",
+    "name": "Ксения",
+    "source": "Silero"
+  },
+  {
+    "id": "aidar",
+    "name": "Айдар",
+    "source": "Silero"
+  }
+]

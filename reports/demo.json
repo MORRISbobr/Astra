@@ -1,0 +1,788 @@
+{
+  "format": "astra-1",
+  "engine": "OpenSpiel 2.0.2 / hanabi",
+  "seed": "3093010791453025411",
+  "policy": "planner",
+  "score": 23,
+  "ending": "deck",
+  "misplays": 1,
+  "events": [
+    {
+      "turn": 1,
+      "score": 0,
+      "actor": 0,
+      "uid": 15,
+      "shown": null,
+      "touched": [
+        3,
+        4
+      ],
+      "scored": false
+    },
+    {
+      "turn": 2,
+      "score": 1,
+      "actor": 1,
+      "uid": 8,
+      "shown": 10,
+      "touched": [],
+      "scored": true,
+      "reason": "certain",
+      "confidence": 1.0
+    },
+    {
+      "turn": 3,
+      "score": 1,
+      "actor": 0,
+      "uid": 1,
+      "shown": 9,
+      "touched": [],
+      "scored": false
+    },
+    {
+      "turn": 4,
+      "score": 1,
+      "actor": 1,
+      "uid": 15,
+      "shown": null,
+      "touched": [
+        2
+      ],
+      "scored": false,
+      "reason": "point",
+      "confidence": null
+    },
+    {
+      "turn": 5,
+      "score": 1,
+      "actor": 0,
+      "uid": 14,
+      "shown": null,
+      "touched": [
+        3
+      ],
+      "scored": false
+    },
+    {
+      "turn": 6,
+      "score": 2,
+      "actor": 1,
+      "uid": 8,
+      "shown": 20,
+      "touched": [],
+      "scored": true,
+      "reason": "certain",
+      "confidence": 1.0
+    },
+    {
+      "turn": 7,
+      "score": 3,
+      "actor": 0,
+      "uid": 7,
+      "shown": 15,
+      "touched": [],
+      "scored": true
+    },
+    {
+      "turn": 8,
+      "score": 3,
+      "actor": 1,
+      "uid": 16,
+      "shown": null,
+      "touched": [
+        0,
+        3
+      ],
+      "scored": false,
+      "reason": "point",
+      "confidence": null
+    },
+    {
+      "turn": 9,
+      "score": 3,
+      "actor": 0,
+      "uid": 16,
+      "shown": null,
+      "touched": [
+        1
+      ],
+      "scored": false
+    },
+    {
+      "turn": 10,
+      "score": 3,
+      "actor": 1,
+      "uid": 13,
+      "shown": null,
+      "touched": [
+        0,
+        2
+      ],
+      "scored": false,
+      "reason": "unlock",
+      "confidence": null
+    },
+    {
+      "turn": 11,
+      "score": 4,
+      "actor": 0,
+      "uid": 5,
+      "shown": 16,
+      "touched": [],
+      "scored": true
+    },
+    {
+      "turn": 12,
+      "score": 4,
+      "actor": 1,
+      "uid": 17,
+      "shown": null,
+      "touched": [
+        1,
+        3,
+        4
+      ],
+      "scored": false,
+      "reason": "unlock",
+      "confidence": null
+    },
+    {
+      "turn": 13,
+      "score": 5,
+      "actor": 0,
+      "uid": 6,
+      "shown": 17,
+      "touched": [],
+      "scored": true
+    },
+    {
+      "turn": 14,
+      "score": 5,
+      "actor": 1,
+      "uid": 19,
+      "shown": null,
+      "touched": [
+        4
+      ],
+      "scored": false,
+      "reason": "save",
+      "confidence": null
+    },
+    {
+      "turn": 15,
+      "score": 5,
+      "actor": 0,
+      "uid": 13,
+      "shown": null,
+      "touched": [
+        1,
+        2
+      ],
+      "scored": false
+    },
+    {
+      "turn": 16,
+      "score": 6,
+      "actor": 1,
+      "uid": 7,
+      "shown": 18,
+      "touched": [],
+      "scored": true,
+      "reason": "risk",
+      "confidence": 0.6666666666666666
+    },
+    {
+      "turn": 17,
+      "score": 6,
+      "actor": 0,
+      "uid": 0,
+      "shown": 8,
+      "touched": [],
+      "scored": false
+    },
+    {
+      "turn": 18,
+      "score": 6,
+      "actor": 1,
+      "uid": 13,
+      "shown": null,
+      "touched": [
+        3
+      ],
+      "scored": false,
+      "reason": "unlock",
+      "confidence": null
+    },
+    {
+      "turn": 19,
+      "score": 7,
+      "actor": 0,
+      "uid": 8,
+      "shown": 19,
+      "touched": [],
+      "scored": true
+    },
+    {
+      "turn": 20,
+      "score": 7,
+      "actor": 1,
+      "uid": 15,
+      "shown": null,
+      "touched": [
+        4
+      ],
+      "scored": false,
+      "reason": "point",
+      "confidence": null
+    },
+    {
+      "turn": 21,
+      "score": 7,
+      "actor": 0,
+      "uid": 3,
+      "shown": 23,
+      "touched": [],
+      "scored": false
+    },
+    {
+      "turn": 22,
+      "score": 7,
+      "actor": 1,
+      "uid": 11,
+      "shown": null,
+      "touched": [
+        3,
+        4
+      ],
+      "scored": false,
+      "reason": "unlock",
+      "confidence": null
+    },
+    {
+      "turn": 23,
+      "score": 8,
+      "actor": 0,
+      "uid": 8,
+      "shown": 5,
+      "touched": [],
+      "scored": true
+    },
+    {
+      "turn": 24,
+      "score": 8,
+      "actor": 1,
+      "uid": 1,
+      "shown": 16,
+      "touched": [],
+      "scored": false,
+      "reason": "spent",
+      "confidence": 1.0
+    },
+    {
+      "turn": 25,
+      "score": 8,
+      "actor": 0,
+      "uid": 16,
+      "shown": null,
+      "touched": [
+        3
+      ],
+      "scored": false
+    },
+    {
+      "turn": 26,
+      "score": 9,
+      "actor": 1,
+      "uid": 8,
+      "shown": 21,
+      "touched": [],
+      "scored": true,
+      "reason": "risk",
+      "confidence": 0.8571428571428571
+    },
+    {
+      "turn": 27,
+      "score": 9,
+      "actor": 0,
+      "uid": 4,
+      "shown": 24,
+      "touched": [],
+      "scored": false
+    },
+    {
+      "turn": 28,
+      "score": 9,
+      "actor": 1,
+      "uid": 14,
+      "shown": null,
+      "touched": [
+        1
+      ],
+      "scored": false,
+      "reason": "unlock",
+      "confidence": null
+    },
+    {
+      "turn": 29,
+      "score": 10,
+      "actor": 0,
+      "uid": 6,
+      "shown": 22,
+      "touched": [],
+      "scored": true
+    },
+    {
+      "turn": 30,
+      "score": 10,
+      "actor": 1,
+      "uid": 3,
+      "shown": 12,
+      "touched": [],
+      "scored": false,
+      "reason": "low_risk",
+      "confidence": 0.4321172248803828
+    },
+    {
+      "turn": 31,
+      "score": 10,
+      "actor": 0,
+      "uid": 15,
+      "shown": null,
+      "touched": [
+        1,
+        3,
+        4
+      ],
+      "scored": false
+    },
+    {
+      "turn": 32,
+      "score": 10,
+      "actor": 1,
+      "uid": 0,
+      "shown": 7,
+      "touched": [],
+      "scored": false,
+      "reason": "low_risk",
+      "confidence": 0.0
+    },
+    {
+      "turn": 33,
+      "score": 10,
+      "actor": 0,
+      "uid": 10,
+      "shown": null,
+      "touched": [
+        3
+      ],
+      "scored": false
+    },
+    {
+      "turn": 34,
+      "score": 11,
+      "actor": 1,
+      "uid": 8,
+      "shown": 0,
+      "touched": [],
+      "scored": true,
+      "reason": "certain",
+      "confidence": 1.0
+    },
+    {
+      "turn": 35,
+      "score": 12,
+      "actor": 0,
+      "uid": 5,
+      "shown": 1,
+      "touched": [],
+      "scored": true
+    },
+    {
+      "turn": 36,
+      "score": 12,
+      "actor": 1,
+      "uid": 0,
+      "shown": 5,
+      "touched": [],
+      "scored": false,
+      "reason": "spent",
+      "confidence": 1.0
+    },
+    {
+      "turn": 37,
+      "score": 13,
+      "actor": 0,
+      "uid": 5,
+      "shown": 2,
+      "touched": [],
+      "scored": true
+    },
+    {
+      "turn": 38,
+      "score": 13,
+      "actor": 1,
+      "uid": 16,
+      "shown": null,
+      "touched": [
+        2,
+        4
+      ],
+      "scored": false,
+      "reason": "point",
+      "confidence": null
+    },
+    {
+      "turn": 39,
+      "score": 14,
+      "actor": 0,
+      "uid": 7,
+      "shown": 6,
+      "touched": [],
+      "scored": true
+    },
+    {
+      "turn": 40,
+      "score": 14,
+      "actor": 1,
+      "uid": 1,
+      "shown": 20,
+      "touched": [],
+      "scored": false,
+      "reason": "spent",
+      "confidence": 1.0
+    },
+    {
+      "turn": 41,
+      "score": 14,
+      "actor": 0,
+      "uid": 1,
+      "shown": 0,
+      "touched": [],
+      "scored": false
+    },
+    {
+      "turn": 42,
+      "score": 14,
+      "actor": 1,
+      "uid": 12,
+      "shown": null,
+      "touched": [
+        1,
+        2,
+        3
+      ],
+      "scored": false,
+      "reason": "unlock",
+      "confidence": null
+    },
+    {
+      "turn": 43,
+      "score": 15,
+      "actor": 0,
+      "uid": 7,
+      "shown": 11,
+      "touched": [],
+      "scored": true
+    },
+    {
+      "turn": 44,
+      "score": 15,
+      "actor": 1,
+      "uid": 1,
+      "shown": 21,
+      "touched": [],
+      "scored": false,
+      "reason": "low_risk",
+      "confidence": 0.6043956043956044
+    },
+    {
+      "turn": 45,
+      "score": 15,
+      "actor": 0,
+      "uid": 17,
+      "shown": null,
+      "touched": [
+        0,
+        1
+      ],
+      "scored": false
+    },
+    {
+      "turn": 46,
+      "score": 15,
+      "actor": 1,
+      "uid": 5,
+      "shown": 22,
+      "touched": [],
+      "scored": false,
+      "reason": "risk",
+      "confidence": 0.6666666666666666
+    },
+    {
+      "turn": 47,
+      "score": 15,
+      "actor": 0,
+      "uid": 12,
+      "shown": null,
+      "touched": [
+        0,
+        3
+      ],
+      "scored": false
+    },
+    {
+      "turn": 48,
+      "score": 16,
+      "actor": 1,
+      "uid": 5,
+      "shown": 12,
+      "touched": [],
+      "scored": true,
+      "reason": "certain",
+      "confidence": 1.0
+    },
+    {
+      "turn": 49,
+      "score": 16,
+      "actor": 0,
+      "uid": 3,
+      "shown": 15,
+      "touched": [],
+      "scored": false
+    },
+    {
+      "turn": 50,
+      "score": 16,
+      "actor": 1,
+      "uid": 18,
+      "shown": null,
+      "touched": [
+        3,
+        4
+      ],
+      "scored": false,
+      "reason": "point",
+      "confidence": null
+    },
+    {
+      "turn": 51,
+      "score": 16,
+      "actor": 0,
+      "uid": 0,
+      "shown": 5,
+      "touched": [],
+      "scored": false
+    },
+    {
+      "turn": 52,
+      "score": 16,
+      "actor": 1,
+      "uid": 12,
+      "shown": null,
+      "touched": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "scored": false,
+      "reason": "unlock",
+      "confidence": null
+    },
+    {
+      "turn": 53,
+      "score": 17,
+      "actor": 0,
+      "uid": 8,
+      "shown": 13,
+      "touched": [],
+      "scored": true
+    },
+    {
+      "turn": 54,
+      "score": 18,
+      "actor": 1,
+      "uid": 7,
+      "shown": 14,
+      "touched": [],
+      "scored": true,
+      "reason": "certain",
+      "confidence": 1.0
+    },
+    {
+      "turn": 55,
+      "score": 18,
+      "actor": 0,
+      "uid": 18,
+      "shown": null,
+      "touched": [
+        2
+      ],
+      "scored": false
+    },
+    {
+      "turn": 56,
+      "score": 19,
+      "actor": 1,
+      "uid": 7,
+      "shown": 3,
+      "touched": [],
+      "scored": true,
+      "reason": "risk",
+      "confidence": 0.75
+    },
+    {
+      "turn": 57,
+      "score": 19,
+      "actor": 0,
+      "uid": 0,
+      "shown": 10,
+      "touched": [],
+      "scored": false
+    },
+    {
+      "turn": 58,
+      "score": 19,
+      "actor": 1,
+      "uid": 14,
+      "shown": null,
+      "touched": [
+        4
+      ],
+      "scored": false,
+      "reason": "point",
+      "confidence": null
+    },
+    {
+      "turn": 59,
+      "score": 19,
+      "actor": 0,
+      "uid": 0,
+      "shown": 10,
+      "touched": [],
+      "scored": false
+    },
+    {
+      "turn": 60,
+      "score": 19,
+      "actor": 1,
+      "uid": 18,
+      "shown": null,
+      "touched": [
+        0,
+        2,
+        3
+      ],
+      "scored": false,
+      "reason": "unlock",
+      "confidence": null
+    },
+    {
+      "turn": 61,
+      "score": 20,
+      "actor": 0,
+      "uid": 8,
+      "shown": 23,
+      "touched": [],
+      "scored": true
+    },
+    {
+      "turn": 62,
+      "score": 20,
+      "actor": 1,
+      "uid": 0,
+      "shown": 15,
+      "touched": [],
+      "scored": false,
+      "reason": "low_risk",
+      "confidence": 0.8
+    },
+    {
+      "turn": 63,
+      "score": 20,
+      "actor": 0,
+      "uid": 19,
+      "shown": null,
+      "touched": [
+        2
+      ],
+      "scored": false
+    },
+    {
+      "turn": 64,
+      "score": 21,
+      "actor": 1,
+      "uid": 7,
+      "shown": 4,
+      "touched": [],
+      "scored": true,
+      "reason": "certain",
+      "confidence": 1.0
+    },
+    {
+      "turn": 65,
+      "score": 21,
+      "actor": 0,
+      "uid": 11,
+      "shown": null,
+      "touched": [
+        1
+      ],
+      "scored": false
+    },
+    {
+      "turn": 66,
+      "score": 21,
+      "actor": 1,
+      "uid": 0,
+      "shown": 1,
+      "touched": [],
+      "scored": false,
+      "reason": "spent",
+      "confidence": 1.0
+    },
+    {
+      "turn": 67,
+      "score": 21,
+      "actor": 0,
+      "uid": 17,
+      "shown": null,
+      "touched": [
+        0,
+        2
+      ],
+      "scored": false
+    },
+    {
+      "turn": 68,
+      "score": 22,
+      "actor": 1,
+      "uid": 5,
+      "shown": 7,
+      "touched": [],
+      "scored": true,
+      "reason": "certain",
+      "confidence": 1.0
+    },
+    {
+      "turn": 69,
+      "score": 23,
+      "actor": 0,
+      "uid": 5,
+      "shown": 8,
+      "touched": [],
+      "scored": true
+    },
+    {
+      "turn": 70,
+      "score": 23,
+      "actor": 1,
+      "uid": 0,
+      "shown": 3,
+      "touched": [],
+      "scored": false,
+      "reason": "end",
+      "confidence": 1.0
+    }
+  ]
+}
